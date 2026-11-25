@@ -14,7 +14,7 @@ At a 24-hour horizon this universe mean-reverts hard (past-24h return vs next-24
 - **Crash brake** — buys no new dip while the equal-weight universe is down more than 8% over 24h, so a freefall is not caught knife-first.
 - **Compliance valve** — the guardrails need at least 8 filled orders, and quiet windows fire few dip signals, so from scored bar 42 on, while fewer than 8 orders have filled, the worst 24h performer is bought small (10% of equity) every 4 bars with a tight +1.5% / -1.5% exit.
 
-On the kit's dev window it scores **+$542 net PnL** (buy-and-hold: -$869; best house baseline, MACD-CCI: -$20), with 21 trades and 1.6% max drawdown. It is a pure function of the bars the harness sends — no clock, no randomness, no network — so two runs produce the same action log byte for byte.
+On the kit's dev window it scores **+$559 net PnL** (buy-and-hold: -$869; best house baseline, MACD-CCI: -$20), with 19 trades, 7 symbols, a 91% win rate and 1.9% max drawdown (90% interval +$290 .. +$822). It is a pure function of the bars the harness sends — no clock, no randomness, no network — so two runs produce the same action log byte for byte.
 
 ## Run it
 
